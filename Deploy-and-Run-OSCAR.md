@@ -1,0 +1,51 @@
+## MaPS Installation
+
+### Required Software
+
+First install the pre requisite software.
+
+#### APT based systems (Debian/Ubuntu/Mint/etc)
+
+```bash
+$ sudo apt install libcairo2-dev gcc python3-dev libgirepository1.0-dev libostree-dev fuse-overlayfs python3-venv libcap-dev autoconf
+```
+#### DNF based systems (Fedora/RHEL/CentOS/etc)
+
+Currently, MaPS does not work on fedora based systems.
+
+### MaPS
+
+Clone maps to somewhere convenient.
+
+```bash 
+$ git clone https://github.com/aaruni96/maps.git && cd maps
+```
+
+Setup a python venv, and install `PyGObject`
+
+```bash
+$ python3 -m venv .venv
+$ source .venv/bin/activate
+$ pip install PyGObject
+```
+
+Check that MaPS works
+
+```bash
+$ python src/maps.py --list
+```
+
+## Deploy OSCAR
+
+Once MaPS is running deploy and run OSCAR.
+
+```bash
+$ python src/maps.py -d org.oscar_system.org/x86_64/latest
+$ python src/maps.py -r org.oscar_system.org/x86_64/latest
+```
+
+This will launch a shell inside the OSCAR runtime. Then simply launch julia inside the runtime.
+
+```bash
+root@runtime# julia
+```
