@@ -11,7 +11,9 @@ $ sudo apt install libcairo2-dev gcc python3-dev libgirepository1.0-dev libostre
 ```
 #### DNF based systems (Fedora/RHEL/CentOS/etc)
 
-Currently, MaPS does not work on fedora based systems.
+```bash
+$ sudo dnf install cairo-devel gcc python3-devel gobject-introspection-devel ostree-devel fuse-overlayfs libcap-devel autoconf cairo-gobject-devel
+```
 
 ### MaPS
 
@@ -40,12 +42,12 @@ $ python src/maps.py --list
 Once MaPS is running deploy and run OSCAR.
 
 ```bash
-$ python src/maps.py -d org.oscar_system.org/x86_64/latest
-$ python src/maps.py -r org.oscar_system.org/x86_64/latest
+$ python src/maps.py -d org.oscar_system.oscar/x86_64/latest
+$ python src/maps.py -r org.oscar_system.oscar/x86_64/latest
 ```
 
 This will launch a shell inside the OSCAR runtime. Then simply launch julia inside the runtime.
 
 ```bash
-root@runtime# julia
+root@runtime:~# julia
 ```
