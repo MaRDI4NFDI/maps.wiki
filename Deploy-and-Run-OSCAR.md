@@ -15,6 +15,11 @@ $ sudo apt install libcairo2-dev gcc python3-dev libgirepository1.0-dev libostre
 $ sudo dnf install cairo-devel gcc python3-devel gobject-introspection-devel ostree-devel fuse-overlayfs libcap-devel autoconf cairo-gobject-devel
 ```
 
+#### pacman based systems (Arch Linux/Endeavour OS/Manjaro/etc)
+```bash
+sudo pacman -Sy ostree fuse-overlayfs
+```
+
 ### MaPS
 
 Clone maps to somewhere convenient.
