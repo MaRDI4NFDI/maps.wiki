@@ -33,7 +33,7 @@ Setup a python venv, and install `PyGObject`
 ```bash
 $ python3 -m venv .venv
 $ source .venv/bin/activate
-$ pip install PyGObject
+$ pip install PyGObject tomli
 ```
 
 Check that MaPS works
