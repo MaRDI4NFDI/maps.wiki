@@ -29,3 +29,12 @@ maps --package --commit /path/to/tree rev.dns.package/arch/version
 ## Publishing your runtime
 
 **TODO**
+
+## A Note on Fakeroot
+
+Right now, you cannot execute `chown`, `chgrp`, `chmod` etc while inside the runtime. This is standard behaviour of Linux user namespaces, and is not a choice made by maps, but a limitation we must live with. This means, sometimes, installing packages will fail as the install scripts can have these operations. As a workaround, one can use [fakeroot](https://salsa.debian.org/clint/fakeroot) with the env var `FAKEROOTDONTTRYCHOWN` set to `'1'`.
+
+```bash
+export FAKEROOTDONTTRYCHOWN='1'
+fakeroot apt install openssh-client
+```
