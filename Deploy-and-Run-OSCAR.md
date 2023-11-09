@@ -28,7 +28,7 @@ Clone maps to somewhere convenient.
 $ git clone https://github.com/aaruni96/maps.git && cd maps
 ```
 
-Setup a python venv, and install `PyGObject`
+Setup a python venv, and install the python dependencies.
 
 ```bash
 $ python3 -m venv .venv
