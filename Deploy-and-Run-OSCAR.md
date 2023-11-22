@@ -47,8 +47,8 @@ $ python src/maps.py --list
 Once MaPS is running deploy and run OSCAR.
 
 ```bash
-$ python src/maps.py -d org.oscar_system.oscar/x86_64/latest
-$ python src/maps.py -r org.oscar_system.oscar/x86_64/latest
+$ python src/maps -d org.oscar_system.oscar/x86_64/latest
+$ python src/maps -r org.oscar_system.oscar/x86_64/latest
 ```
 
 This will launch a shell inside the OSCAR runtime. Then simply launch julia inside the runtime.
