@@ -62,3 +62,7 @@ python src/maps --list
    ```bash
    sudo apt update && sudo apt install maps
    ```
+1. Check that MaPS works
+   ```bash
+   maps --list
+   ```
