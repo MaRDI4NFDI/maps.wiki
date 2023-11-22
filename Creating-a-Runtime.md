@@ -7,7 +7,7 @@ Note that we only start out with the debian runtime to be able to make this exam
 There is no special "initialization" process, it amounts to simply populating a directory with a workable tree. Here, we checkout the debian base from the MaPS repository, and copy the tree into a directory of choice.
 
 ```bash
-maps --package --initialize /path/to/tree
+maps package --initialize /path/to/tree
 ```
 
 ## Launch a sandbox into the tree
@@ -15,7 +15,7 @@ maps --package --initialize /path/to/tree
 At this point, our tree is mutable. One can freely modify this even from the host OS, but its usually more straightforward to set up things inside sandbox. Any changes made to this tree will be saved into the runtime itself.
 
 ```bash
-maps --package --sandbox /path/to/tree
+maps package --sandbox /path/to/tree
 ```
 
 ## Commit your changes
@@ -23,7 +23,7 @@ maps --package --sandbox /path/to/tree
 Once the runtime is ready, commit the runtime into your ostree repository. It is recommended to name your runtime in the triplet of reverse-dns/architecture/version. For example, "com.example.package/x86_64/2023.08"
 
 ```bash
-maps --package --commit /path/to/tree rev.dns.package/arch/version
+maps package --commit /path/to/tree rev.dns.package/arch/version
 ```
 
 ## Publishing your runtime
