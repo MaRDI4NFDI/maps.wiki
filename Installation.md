@@ -17,7 +17,7 @@ sudo dnf install cairo-devel gcc python3-devel gobject-introspection-devel ostre
 
 #### pacman based systems (Arch Linux/Endeavour OS/Manjaro/etc)
 ```bash
-sudo pacman -Sy ostree fuse-overlayfs
+sudo pacman -Sy base-devel cairo git gobject-introspection-runtime python3 ostree fuse-overlayfs
 ```
 
 ### MaPS
