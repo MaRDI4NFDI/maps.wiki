@@ -7,12 +7,12 @@ First install the dependencies.
 #### APT based systems (Debian/Ubuntu/Mint/etc)
 
 ```bash
-sudo apt install libcairo2-dev gcc python3-dev libgirepository1.0-dev libostree-dev fuse-overlayfs python3-venv libcap-dev autoconf
+sudo apt install git libcairo2-dev gcc python3-dev libgirepository1.0-dev libostree-dev fuse-overlayfs python3-venv libcap-dev autoconf
 ```
 #### DNF based systems (Fedora/RHEL/CentOS/etc)
 
 ```bash
-sudo dnf install cairo-devel gcc python3-devel gobject-introspection-devel ostree-devel fuse-overlayfs libcap-devel autoconf cairo-gobject-devel
+sudo dnf install git cairo-devel gcc python3-devel gobject-introspection-devel ostree-devel fuse-overlayfs libcap-devel autoconf cairo-gobject-devel
 ```
 
 #### pacman based systems (Arch Linux/Endeavour OS/Manjaro/etc)
