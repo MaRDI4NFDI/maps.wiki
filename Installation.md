@@ -66,3 +66,19 @@ python src/maps --list
    ```bash
    maps --list
    ```
+### DNF based systems
+
+1. Add the repo to your system
+   ```bash
+   sudo dnf config-manager --add-repo https://repo.oscar-system.org/dnf-repo/rptu.repo
+   ```
+
+1. Install MaPS
+   ```bash
+   sudo dnf check-update && sudo dnf install maps
+   ```
+
+1. Check that MaPS works
+   ```bash
+   maps --list
+   ```
