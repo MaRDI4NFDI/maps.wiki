@@ -56,3 +56,5 @@ This will launch a shell inside the OSCAR runtime. Then simply launch julia insi
 ```bash
 root@runtime:~# julia
 ```
+
+![oscar](https://github.com/aaruni96/maps/assets/7453256/b36e544e-a009-453c-8272-1eec7401caeb)
