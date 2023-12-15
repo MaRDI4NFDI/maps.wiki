@@ -82,3 +82,21 @@ python src/maps --list
    ```bash
    maps --list
    ```
+
+### Arch based systems
+
+1. Download the `PKGBUILD` file into a convenient directory
+   ```bash
+   mkdir maps && cd maps
+   wget 'https://repo.oscar-system.org/arch/PKGBUILD'
+   ```
+
+1. Use `makepkg` to install
+   ```bash
+   makepkg -si
+   ```
+
+1. Test that MaPS works
+   ```bash
+   maps --list
+   ```
