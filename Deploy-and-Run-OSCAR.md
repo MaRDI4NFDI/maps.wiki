@@ -39,7 +39,7 @@ $ pip install PyGObject tomli
 Check that MaPS works
 
 ```bash
-$ python src/maps.py --list
+$ python src/maps --list
 ```
 
 ## Deploy OSCAR
