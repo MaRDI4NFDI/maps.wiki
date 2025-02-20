@@ -28,7 +28,15 @@ maps package --commit /path/to/tree rev.dns.package/arch/version
 
 ## Publishing your runtime
 
-**TODO**
+You can can upload your runtime to an instance of the maps upload server by specifying your server URL and authentication credentials. If the runtime you are trying to upload is called `com.example.package/x86_64/2023.08`, then you can upload it to an example server.
+
+```
+export TUSTARGET="https://maps-upload-server.example.com"
+export MTDAUTH="username:password"
+maps --upload "com.example.package/x86_64/2023.08"
+```
+
+An official server is under development. The procedure to get credentials for the official server, as well as specifications of the official server for setting up third party servers will be published soon.
 
 ## A Note on Fakeroot
 
