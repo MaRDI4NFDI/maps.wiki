@@ -14,13 +14,14 @@ We depend on the following other programs and libraries:
 1. `python3-dev`
 1. `libgirepository1.0-dev`
 1. `libostree-dev`
-1. `fuse-overlayfs`
 1. `pygobject`
 1. `bubblewrap`
 1. `tomli`
+1. `tuspy`
+1. `progress`
 
 ## Technical Overview
 
 ### Deploying Software
 
-We deploy software in `$HOME/.var/maps/app-id/`, in directories `live`, `rofs`, and `rwfs`. Ostree repo is checked out in `rofs`, and marked as read only. Then `rwfs` is overlayed on `rofs`, and presented as `live`. This way the user gets a live mutable tree, but the actual ostree repo is left unmodified and can be reverted to.
+We deploy software in `$HOME/.var/org.mardi.maps/remote/app-id/`, in directories `rofs`, and `rwfs`. Ostree repo is checked out in `rofs`, and marked as read only. Then `rwfs` is overlayed on `rofs` at runtime. This way the user gets a live mutable tree, but the actual ostree repo is left unmodified and can be reverted to.
