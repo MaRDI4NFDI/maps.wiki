@@ -1,6 +1,16 @@
 [VIBRANT](https://github.com/AnantharamanLab/VIBRANT) is a virus identification tool in python.
 
-The runtime is called `github.anantharaman.vibrant/x86_64/1.2.1` and can be installed with `maps -d github.anantharaman.vibrant/x86_64/1.2.1`. Then execute using `maps -r github.anantharaman.vibrant/x86_64/1.2.1`.
+The runtime is called `github.anantharaman.vibrant/x86_64/1.2.1` and can be installed with 
+
+```bash
+maps -d github.anantharaman.vibrant/x86_64/1.2.1
+```
+
+Then execute using 
+
+```bash
+maps -r github.anantharaman.vibrant/x86_64/1.2.1
+```
 
 The runtime includes all the prerequisite packages, and the database already installed and ready to go.
 
