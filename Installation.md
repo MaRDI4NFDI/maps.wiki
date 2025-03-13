@@ -48,24 +48,18 @@ python src/maps --list
 
 ### APT based systems
 
-1. Add the signing key to your system
+> Note, this requires a distribution which bundles the `python-tuspy` package, for example, Debian
+> 12 and newer, or Ubuntu 24.04 and newer. Check
+> https://repology.org/project/python%3Atuspy/versions for more details.
 
+1. Download the maps installer in the `.deb` format from
+   https://github.com/mardI4NFDI/maps/releases/latest .
+
+2. Install this file using the terminal
    ```bash
-   sudo mkdir -pv /etc/apt/keys
-   curl -SsL 'https://repo.oscar-system.org/apt-repo/pgp-key.public' | sudo tee /etc/apt/keys/maps.asc
+   $ sudo apt install ./maps*.deb
    ```
-1. Add the repo to your sources list
-   ```bash
-   echo "deb [signed-by=/etc/apt/keys/maps.asc] https://repo.oscar-system.org/apt-repo stable main" | sudo tee /etc/apt/sources.list.d/maps.list
-   ```
-1. Install maps
-   ```bash
-   sudo apt update && sudo apt install maps
-   ```
-1. Check that MaPS works
-   ```bash
-   maps --list
-   ```
+
 ### Arch based systems
 
 MaPS is published on the Arch User Repository (aur). You can download and install MaPS from the AUR.
@@ -81,18 +75,16 @@ yay -S maps
 #### Manually
 
 1. Install tuspy from the aur.
-
-```bash
-git clone https://aur.archlinux.org/python-tuspy.git && cd python-tuspy
-makepkg -si
-```
+   ```bash
+   git clone https://aur.archlinux.org/python-tuspy.git && cd python-tuspy
+   makepkg -si
+   ```
 
 2. Install maps from the aur
-
-```bash
-git clone https://aur.archlinux.org/maps.git && cd maps
-makepkg -si
-```
+   ```bash
+   git clone https://aur.archlinux.org/maps.git && cd maps
+   makepkg -si
+   ```
 
 ### DNF based systems
 
