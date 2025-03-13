@@ -7,17 +7,17 @@ First install the dependencies.
 #### APT based systems (Debian/Ubuntu/Mint/etc)
 
 ```bash
-sudo apt install git libcairo2-dev gcc python3-dev libgirepository1.0-dev libostree-dev fuse-overlayfs python3-venv libcap-dev autoconf
+sudo apt install git libcairo2-dev gcc python3-dev libgirepository1.0-dev libostree-dev fuse-overlayfs python3-venv libcap-dev autoconf meson ostree
 ```
 #### DNF based systems (Fedora/RHEL/CentOS/etc)
 
 ```bash
-sudo dnf install git cairo-devel gcc python3-devel gobject-introspection-devel ostree-devel fuse-overlayfs libcap-devel autoconf cairo-gobject-devel
+sudo dnf install git cairo-devel gcc python3-devel gobject-introspection-devel ostree-devel fuse-overlayfs libcap-devel autoconf cairo-gobject-devel meson ostree
 ```
 
 #### pacman based systems (Arch Linux/Endeavour OS/Manjaro/etc)
 ```bash
-sudo pacman -Sy base-devel cairo git gobject-introspection-runtime python3 ostree fuse-overlayfs
+sudo pacman -Sy base-devel cairo git gobject-introspection-runtime python3 ostree fuse-overlayfs meson
 ```
 
 ### MaPS
@@ -33,13 +33,13 @@ Setup a python venv, and install the python dependencies.
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install PyGObject tomli
+pip install -r requirements.txt
 ```
 
 Check that MaPS works
 
 ```bash
-python src/maps --list
+./src/maps --list
 ```
 
 ## Using a Package Manager
