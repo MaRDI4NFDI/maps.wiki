@@ -85,18 +85,28 @@ python src/maps --list
 
 ### Arch based systems
 
-1. Download the `PKGBUILD` file into a convenient directory
-   ```bash
-   mkdir maps && cd maps
-   wget 'https://repo.oscar-system.org/arch/PKGBUILD'
-   ```
+MaPS is published on the Arch User Repository (aur). You can download and install MaPS from the AUR.
 
-1. Use `makepkg` to install
-   ```bash
-   makepkg -si
-   ```
+### Using an AUR helper
 
-1. Test that MaPS works
-   ```bash
-   maps --list
-   ```
+Install `maps` using your aur helper. For example, if you use `yay`, the command is
+
+```bash
+yay -S maps
+```
+
+### Manually
+
+1. Install tuspy from the aur.
+
+```bash
+git clone https://aur.archlinux.org/python-tuspy.git && cd python-tuspy
+makepkg -si
+```
+
+2. Install maps from the aur
+
+```bash
+git clone https://aur.archlinux.org/maps.git && cd maps
+makepkg -si
+```
