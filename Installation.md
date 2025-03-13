@@ -66,28 +66,11 @@ python src/maps --list
    ```bash
    maps --list
    ```
-### DNF based systems
-
-1. Add the repo to your system
-   ```bash
-   sudo dnf config-manager --add-repo https://repo.oscar-system.org/dnf-repo/rptu.repo
-   ```
-
-1. Install MaPS
-   ```bash
-   sudo dnf check-update && sudo dnf install maps
-   ```
-
-1. Check that MaPS works
-   ```bash
-   maps --list
-   ```
-
 ### Arch based systems
 
 MaPS is published on the Arch User Repository (aur). You can download and install MaPS from the AUR.
 
-### Using an AUR helper
+#### Using an AUR helper
 
 Install `maps` using your aur helper. For example, if you use `yay`, the command is
 
@@ -95,7 +78,7 @@ Install `maps` using your aur helper. For example, if you use `yay`, the command
 yay -S maps
 ```
 
-### Manually
+#### Manually
 
 1. Install tuspy from the aur.
 
@@ -110,3 +93,7 @@ makepkg -si
 git clone https://aur.archlinux.org/maps.git && cd maps
 makepkg -si
 ```
+
+### DNF based systems
+
+Due to the requirement of python-tuspy, DNF based systems are currently not supported!
