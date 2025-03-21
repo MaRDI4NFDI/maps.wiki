@@ -57,7 +57,7 @@ Check that MaPS works
 
 2. Install this file using the terminal
    ```bash
-   $ sudo apt install ./maps*.deb
+   sudo apt install ./maps*.deb
    ```
 
 ### Arch based systems
@@ -88,4 +88,21 @@ yay -S maps
 
 ### DNF based systems
 
-Due to the requirement of python-tuspy, DNF based systems are currently not supported!
+#### Make sure COPR is installed
+
+```bash
+sudo dnf install dnf-plugins-core
+```
+
+#### Enable the python3-tuspy and maps copr repositores
+
+```bash
+sudo dnf copr enable aaruni96/python3-tuspy
+sudo dnf copr enable aaruni96/maps
+```
+
+#### Install MaPS using DNF
+
+```bash
+sudo dnf install maps
+```
