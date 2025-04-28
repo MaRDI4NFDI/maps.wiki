@@ -7,17 +7,17 @@ First install the pre requisite software.
 #### APT based systems (Debian/Ubuntu/Mint/etc)
 
 ```bash
-$ sudo apt install libcairo2-dev gcc python3-dev libgirepository1.0-dev libostree-dev fuse-overlayfs python3-venv libcap-dev autoconf
+sudo apt install git libcairo2-dev gcc python3-dev libgirepository1.0-dev libostree-dev python3-venv libcap-dev autoconf meson ostree
 ```
 #### DNF based systems (Fedora/RHEL/CentOS/etc)
 
 ```bash
-$ sudo dnf install cairo-devel gcc python3-devel gobject-introspection-devel ostree-devel fuse-overlayfs libcap-devel autoconf cairo-gobject-devel
+sudo dnf install git cairo-devel gcc python3-devel gobject-introspection-devel ostree-devel libcap-devel autoconf cairo-gobject-devel meson ostree
 ```
 
 #### pacman based systems (Arch Linux/Endeavour OS/Manjaro/etc)
 ```bash
-sudo pacman -Sy ostree fuse-overlayfs gobject-introspection
+sudo pacman -Sy base-devel cairo git gobject-introspection-runtime python3 ostree meson
 ```
 
 ### MaPS
@@ -33,7 +33,7 @@ Setup a python venv, and install the python dependencies.
 ```bash
 $ python3 -m venv .venv
 $ source .venv/bin/activate
-$ pip install PyGObject tomli
+$ pip install -r requirements.txt
 ```
 
 Check that MaPS works
@@ -51,7 +51,7 @@ $ python src/maps -d org.oscar_system.oscar/x86_64/latest
 $ python src/maps -r org.oscar_system.oscar/x86_64/latest
 ```
 
-This will launch a shell inside the OSCAR runtime. Then simply launch julia inside the runtime.
+This will launch a shell inside the OSCAR runtime. Then launch julia inside the runtime.
 
 ```bash
 root@runtime:~# julia
